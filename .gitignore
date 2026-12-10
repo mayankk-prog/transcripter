@@ -1,0 +1,6 @@
+venv/
+project/*
+!project/hint.txt
+__pycache__/
+*.pyc
+run_log.txt
